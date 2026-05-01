@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+.Shaad {
+        background: rgb(9, 194, 255);
+        color: purple
+     }
+
+
+p,h2{
+    background: rgb(138, 205, 50);
+    color: #ffffff;
+}
+
+ {
+    color: aqua;
+    background-color: yellow;
+}
+
+
+body {
+    background-image: url("image\ bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: aqua;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 50px;
+}
+
+h1 {
+    border: 10px dashed yellow;
+}   
